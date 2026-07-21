@@ -1,0 +1,40 @@
+.header-logo-container {
+	position: absolute;
+	top: 40px; /* Align with sidebar padding-top */
+	left: 50%;
+	transform: translateX(-50%);
+	z-index: 1000;
+	pointer-events: auto; /* So the link is clickable */
+}
+
+/* --logo-scale (theme.logoScale / 100) sizes the text and image logo alike. */
+.header-logo {
+	display: block;
+	font-family: var(--font-heading, var(--font-family));
+	font-size: calc(2rem * var(--logo-scale, 1));
+	font-weight: 800;
+	letter-spacing: -0.02em;
+	color: var(--color-text);
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.header-logo-image {
+	display: block;
+	height: calc(56px * var(--logo-scale, 1));
+	width: auto;
+	max-width: 70vw;
+	object-fit: contain;
+}
+
+@media (max-width: 768px) {
+	.header-logo-container {
+		top: 20px;
+	}
+	.header-logo {
+		font-size: calc(1.1rem * var(--logo-scale, 1));
+	}
+	.header-logo-image {
+		height: calc(34px * var(--logo-scale, 1));
+	}
+}

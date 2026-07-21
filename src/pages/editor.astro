@@ -1,0 +1,51 @@
+---
+// The browser-based editor — the no-code builder people use to create and publish their
+// site. It's deployed with the site (but noindex) so it works from any device; it's never
+// part of a visitor-facing page. Rendered client-only (uploads, IndexedDB, OAuth redirect).
+import EditorApp from '../editor/EditorApp';
+import Favicons from '../components/Favicons.astro';
+// The preview renders the portfolio components inside a client:only island, whose
+// code-split CSS Astro can't discover without an SSR pass. Import the styles at the
+// page level so they're linked in the production build. See preview.css for details.
+import '../portfolio/preview.css';
+
+const base = import.meta.env.BASE_URL;
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="robots" content="noindex" />
+		<Favicons base={base} />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap"
+			rel="stylesheet"
+		/>
+		<title>Hangwork editor</title>
+		<!-- Lemon Squeezy checkout overlay: opens the license purchase in a modal over the
+		     editor instead of navigating away. LicenseGateModal calls window.LemonSqueezy.Url.Open. -->
+		<script src="https://assets.lemonsqueezy.com/lemon.js" defer is:inline></script>
+		<script is:inline>
+			window.addEventListener('load', () => window.createLemonSqueezy?.());
+		</script>
+	</head>
+	<body>
+		<EditorApp client:only="react" base={base} />
+	</body>
+</html>
+
+<style is:global>
+	html,
+	body {
+		margin: 0;
+		padding: 0;
+		height: 100%;
+	}
+	* {
+		box-sizing: border-box;
+	}
+</style>

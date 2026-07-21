@@ -1,0 +1,550 @@
+{
+  "formatVersion": 1,
+  "runtimeVersion": "1.1.3",
+  "sourceCommit": "development",
+  "siteUrl": "https://stroudwj.github.io",
+  "basePath": "/portfolio-template",
+  "isProductSite": true,
+  "managedFiles": {
+    ".github/workflows/deploy.yml": {
+      "sha256": "a91217fe70cfddd29d426dd41fedbc902e29e596759912b1e26856698b82b06c",
+      "gitBlobSha": "75ae0b4e9a971d05b836ccfde9b84da5423a822d"
+    },
+    "astro.config.mjs": {
+      "sha256": "bdf260af84bd04f49fb805fc99a451d7849903d08efdaaea6e9cabfaae822a24",
+      "gitBlobSha": "4bfc51b676d04d004333cbaf6a093e09ce9560e3"
+    },
+    "package-lock.json": {
+      "sha256": "541727036a68582765594084e9ad7e94ea50575f95958aff88f252813d447e79",
+      "gitBlobSha": "0d295b3f4fecfc4fab49f0c6f4297210400232bb"
+    },
+    "package.json": {
+      "sha256": "9f69f23beae07c7718252676fbad2b5ddb8d7b1e7193f72301a584cb5a2cc60a",
+      "gitBlobSha": "b5018501b31ffc66cec2fe1c3a06f0a96ef67459"
+    },
+    "public/assets/brand/hangwork-lockup-dark.svg": {
+      "sha256": "bced0bec00b181b78caccd8eca57d5ffefd4869bf0f096910374d1e95cd90fb5",
+      "gitBlobSha": "57b47f70a7a67a4660ffd8c3ace7e268fb0e5025"
+    },
+    "public/assets/brand/hangwork-lockup.svg": {
+      "sha256": "90010f15ed60ce52424e52660e9c59ac5d0d0cab8cfcc85a96253c098c85600f",
+      "gitBlobSha": "9de889dd888913cacbe3bea39662614d9ba7ac38"
+    },
+    "public/assets/brand/hangwork-mark-dark.svg": {
+      "sha256": "436215f45e212597b08b7f0eabaa600b7d73dca8c97a7f7571279dc0f76b14cc",
+      "gitBlobSha": "03bfbee16cb531edc80f45e1d0d11680e6fc199a"
+    },
+    "public/assets/brand/hangwork-mark.svg": {
+      "sha256": "dabf31a6036d9f7052705b279ce36dc7fa55a330f2365a4568ccdd9b99ef8a33",
+      "gitBlobSha": "e00feb614be629447d724d0de6ca09867dbf93f1"
+    },
+    "src/components/Favicons.astro": {
+      "sha256": "9351938893afe2846465feecfa9e6bf51f0b40bba49ba72ca1d525ba0fe4fd95",
+      "gitBlobSha": "7d0916d34556d1dc010a55fea34fac1223a6ab7b"
+    },
+    "src/components/Landing.astro": {
+      "sha256": "e9859f29e52cd97068c2b59feca0f59041d4ca992f8b1a9b227168e3310f70be",
+      "gitBlobSha": "0cd97daf878a6d758f876ac2115901eb811721bb"
+    },
+    "src/editor/EditorApp.tsx": {
+      "sha256": "3c9b77ebd7b605a867d78af7cc8150d21c1eb94a4d6f0527fc149faa857de632",
+      "gitBlobSha": "29d14c6f301cfb74539506bd5c4c048453903992"
+    },
+    "src/editor/components/AddPageButton.tsx": {
+      "sha256": "a9baa6de6bb086cb690bbc6968b0943d16232528e48afce76b3fa209001ac845",
+      "gitBlobSha": "077dd9d836ab49e64d823673791fac07b0558f68"
+    },
+    "src/editor/components/ConnectGitHubModal.tsx": {
+      "sha256": "ed74947ce79aaa9fd8fde1ef3b11dad2c4d20db3b88f48306b52233e93bb3821",
+      "gitBlobSha": "7f63ce66f2a4e1bc9a542741b3807803a9c3ce28"
+    },
+    "src/editor/components/CreativeEditor.tsx": {
+      "sha256": "750504a68a999cd78803b6b15f70813fba33acb29de8f1013b1c3db7e9490be9",
+      "gitBlobSha": "28a5cc9a6940137d62dcae1df7bd3562e4e7765c"
+    },
+    "src/editor/components/CustomDomainModal.tsx": {
+      "sha256": "92f8deb90476015a08492b594bf3edce40e38e938459202e8592ef633c97f05b",
+      "gitBlobSha": "e988f3f910ed0ce8dd07e7e33f0b622fb5dd87a2"
+    },
+    "src/editor/components/FooterEditor.tsx": {
+      "sha256": "7bb533282eca572f260b8aedee944b5d26fb63d2374b2473070f7c3e488af019",
+      "gitBlobSha": "133890d0028335e062507d92d66208b6bbb42ce3"
+    },
+    "src/editor/components/GitHubControls.tsx": {
+      "sha256": "1d3799302e9507f737d345186b639099d555094276ffc851de59a32bad11d313",
+      "gitBlobSha": "0b6e6008f1fabc87fb25e47b9d404312c0d3bd83"
+    },
+    "src/editor/components/ImageCollectionEditor.tsx": {
+      "sha256": "81426d11ff91de65f6dee6221cfa7d6e1ba0b639936a2de016ef48f729026c7c",
+      "gitBlobSha": "d3f0bcefd1d15954dc735d2396cef6650d43c8bb"
+    },
+    "src/editor/components/LayoutEditor.tsx": {
+      "sha256": "919199249758598cdce25121042ffb0c3ee6790b2d5a4c007a30b07f82ad6502",
+      "gitBlobSha": "1ebf40782f0fd78a800bc94a1cb8e1a3d016a017"
+    },
+    "src/editor/components/LicenseGateModal.tsx": {
+      "sha256": "e97521f575921952390a5a98a3e833f02b0d924478a9de9a7f4addce48689f28",
+      "gitBlobSha": "72e4a9485c6d6145533093cd51bdbb9a7f51aafa"
+    },
+    "src/editor/components/LoadPublishedModal.tsx": {
+      "sha256": "0e68391f86b70924e7e4c73ed97cca96cbfadd011d1e7a101b3e6f9834806ed6",
+      "gitBlobSha": "8bb447cd3dfec0c2bcc7058749797c4e0a4a73fb"
+    },
+    "src/editor/components/MobileArrangementEditor.tsx": {
+      "sha256": "b7ec4616c0b19550daa88f041300d4a688ed8e22accabed987a2e64216df91eb",
+      "gitBlobSha": "3982d7a24270bc6bce13eda348bc62c9b7bdca5a"
+    },
+    "src/editor/components/PageEditor.tsx": {
+      "sha256": "09285041e35ce45cfb0e3be07c43a27184137bb2965737a0303c5298eb8da57e",
+      "gitBlobSha": "2149260d41b5398b1a4094b88fb6f2ebf63d9266"
+    },
+    "src/editor/components/PageManager.tsx": {
+      "sha256": "98baa726f12e287838b41e97a1bd487eb4cc80f2b67915cb93e37da79081518f",
+      "gitBlobSha": "748587aa813109bbe344c4be96a6abf3a538eecc"
+    },
+    "src/editor/components/PreviewPanel.tsx": {
+      "sha256": "54d3d531f12f6e89694ba41c584eea16f376e26f59a1d76f1e7b1e5b040fba3f",
+      "gitBlobSha": "0da9eaac9b35bbf529c8f2ea290b31bb3b7bc1bf"
+    },
+    "src/editor/components/ProfileEditor.tsx": {
+      "sha256": "921aeec477e8c2f7ab1f198cee4ba2a14b46c5bbcfaf28232ee1f02c8e86e8ce",
+      "gitBlobSha": "71f62dbea47d6cf57471071e3116a557ba9266f3"
+    },
+    "src/editor/components/PublishModal.tsx": {
+      "sha256": "ae5984afe7436dfc937ae57bb75198c75c03359619cd915d597b29f9d5ba77db",
+      "gitBlobSha": "4ceb83e98810631665f6a71fafc5fbf695611443"
+    },
+    "src/editor/components/PublishPanel.tsx": {
+      "sha256": "42bc9bb1baa7090da81beed1801b12e37fb9e0ee3b55fac7acd84d66db51f213",
+      "gitBlobSha": "333bbecb7f6f76924fa797801d931dd2fd589c4c"
+    },
+    "src/editor/components/RenameSiteModal.tsx": {
+      "sha256": "bd066b499dca2141aa50f6a39f1cbd2d8df4f9c3c1889be5353d7abc0f41ff28",
+      "gitBlobSha": "091212e1ace48c3f6ad9d431e858b1be2f4d8958"
+    },
+    "src/editor/components/SharingEditor.tsx": {
+      "sha256": "835bd59e892238405ab11862ce8540d4ef8e3e37ce9400afcceeb690968ea421",
+      "gitBlobSha": "e2d7a0ce60051beca555675f8072a25b3aee3309"
+    },
+    "src/editor/components/SignatureEditor.tsx": {
+      "sha256": "3cc6de13a6c0659bdf1abf1d3f991c3499b3f1af4da54ca44ab30aaeaacfcd80",
+      "gitBlobSha": "afe19d121731a161e3578403cd1620b3f1163ebe"
+    },
+    "src/editor/components/SocialLinksEditor.tsx": {
+      "sha256": "d92f22593f966ee87cf472e94121e47dfd72a78cd20f1540afc962c904e904ed",
+      "gitBlobSha": "5f130bfa3bba3d1664af505c845431f5e4665895"
+    },
+    "src/editor/components/StartScreen.tsx": {
+      "sha256": "d9347be06c110e88e3910a378bb34038682fc85723b64cfb2bac3ab022adc2a8",
+      "gitBlobSha": "e082b93cdc244a7c5cb3d028eea8d397a29567cf"
+    },
+    "src/editor/components/ThemeEditor.tsx": {
+      "sha256": "b6ecdcf89ee9b824f4d1384eb902e1f2152ca6730ce81f7925bc3290c646c087",
+      "gitBlobSha": "21dc0dc5841e1299eb68d7bd50432d92415336a6"
+    },
+    "src/editor/components/VersionHistory.tsx": {
+      "sha256": "c7840786a82afee2549cf5f56bc8b404dfd0f1cbcec97ada4d95623e9247c749",
+      "gitBlobSha": "9091eccd0660b02765efff31a0f64968752fdc4d"
+    },
+    "src/editor/components/ui/ImageDrop.tsx": {
+      "sha256": "f392f662a01992e23fd84741f34002c0d2495305ee7425943ecb92c5a442ed68",
+      "gitBlobSha": "8dd5d6352bca4b6c21b6749a4fb641709affaee2"
+    },
+    "src/editor/components/ui/Modal.tsx": {
+      "sha256": "9f5ac2171fd560bf61f8e8fd57acef65d132993b9095bf0fb4a554b0f4577a73",
+      "gitBlobSha": "18b86453a7ef0e745b3fc1a8bf2f89bf2b50c295"
+    },
+    "src/editor/components/ui/ProgressList.tsx": {
+      "sha256": "a6c4183c3ca71dc58dceb64da6ffc7d389cf05943849ad4b4a75be3470852bac",
+      "gitBlobSha": "ccf2596587dc447a77c443593879c53c62c3a9ee"
+    },
+    "src/editor/components/ui/Sortable.tsx": {
+      "sha256": "083e1bc77202fa46bfe8878b82b9bc0d92ba09e4443e48837f2c98564cecf0f7",
+      "gitBlobSha": "80f2cc59cc7c67866df8dc3dbcb83b17a654e85e"
+    },
+    "src/editor/components/ui/controls.tsx": {
+      "sha256": "2d97af58e05bbfcafefbd98d9605e29edc6e70cc92aab7251193eec047be6fbe",
+      "gitBlobSha": "4af26b69f98a9eb47fd925b6ae6b182d4e1c7d98"
+    },
+    "src/editor/components/useGitHub.ts": {
+      "sha256": "59b4e0c2a8fc7975b25d1ca740c0d1b9ec380e60acd9e8ccd1aaef8dbfb12de8",
+      "gitBlobSha": "21bf1ef37a259b59c16530178381ba739dd09113"
+    },
+    "src/editor/components/useLicense.ts": {
+      "sha256": "be2d6050897af18053470aa837413769c59ec86cb6af9ac4ce794590722d2b12",
+      "gitBlobSha": "91403453aaa91399c8d19a03081dacc0786f4e44"
+    },
+    "src/editor/editor.css": {
+      "sha256": "8612250444eb8642f0734c52556d067c3bd0699cc5173ffd00487a96dd80f590",
+      "gitBlobSha": "2d250fd6eda6d2ad143e88c45fefce566b540995"
+    },
+    "src/editor/lemonsqueezy.d.ts": {
+      "sha256": "55f8df6af7972203b9603a992508d3cefe3c98647498dd5b02e2e277549876ca",
+      "gitBlobSha": "ad293a5d7a5dff1017e4a942ba3875a958c239de"
+    },
+    "src/editor/lib/assets.ts": {
+      "sha256": "408031f110fd7269ae6a640524991fa031648c11644b2998210997e4a9e457b5",
+      "gitBlobSha": "7b1232c56e7f6a7a3bcced844775a2fedfeb850e"
+    },
+    "src/editor/lib/backup.ts": {
+      "sha256": "ce3200b6b3fe46c4675776e8ede9e334c29e1290bb29925dcbcef74c7ce82c30",
+      "gitBlobSha": "76be118ac2b07c45edc57d174aac0d086e838e52"
+    },
+    "src/editor/lib/compressImage.ts": {
+      "sha256": "0d2bce774447d039d16e56d6ecaaff81e0d561f6a6833e054c9a424af7832e86",
+      "gitBlobSha": "54346ce84a5a819cd79a9e9d5be7d79ee5259239"
+    },
+    "src/editor/lib/content-init.ts": {
+      "sha256": "edd5b42fd03774c265edac49798827c57d1b96e502eeb9c098a62ecb0957704f",
+      "gitBlobSha": "b5f817924541783d13eb2fea5326b8ded26332f4"
+    },
+    "src/editor/lib/doc-schema.ts": {
+      "sha256": "37ee76bc1455991d2618e9f2aadad39d06aa624e5825c982132f676a6d3cd973",
+      "gitBlobSha": "fd6f9b5aeb3b8366598828b7ff8426761ef9b826"
+    },
+    "src/editor/lib/exporter.ts": {
+      "sha256": "6e4cdafab49fe43138eac83cfd3a3208a1f670c03930281d511e80f0183c5f11",
+      "gitBlobSha": "1f188a83a961ab8a59fe54d266dff0a0371fafea"
+    },
+    "src/editor/lib/github/base64.ts": {
+      "sha256": "299aae9c8268d54cafa0c4f55cbacd8a577f06a518b1c18b26f7b1b2fabdca76",
+      "gitBlobSha": "3c02a8a68cefda7c592f9261e9e53b40be0ebe33"
+    },
+    "src/editor/lib/github/client.ts": {
+      "sha256": "620e6f07905e528b7ca610cce7dc09f903350e47e13a98651b79654f8806cf4e",
+      "gitBlobSha": "70cc59a1df054462f7f4829515169c1033b6835a"
+    },
+    "src/editor/lib/github/config.ts": {
+      "sha256": "9994b40af614c2ae225eac5e33cfb76bfbcb2729161d8f0157df4934cb430c19",
+      "gitBlobSha": "ae3dddd0ad5046c813f9a3933aa34c79068fa110"
+    },
+    "src/editor/lib/github/gitdata.ts": {
+      "sha256": "01428b74dc9eac078f153fd139f4318171a8aee3be36ff2b6136836f788bc6a9",
+      "gitBlobSha": "c33715dc7dec9a5161166367a4a8eadbb875f802"
+    },
+    "src/editor/lib/github/load.ts": {
+      "sha256": "4cbf0bdb2ee3009b8fd00fd5fbe9495b4a305fa651402cdd1010d2284348b05f",
+      "gitBlobSha": "d3d7155e6b44e46cd4aab4765fa76a3556e45b7f"
+    },
+    "src/editor/lib/github/repo.ts": {
+      "sha256": "29ad72f3a10a928341fbd7d8681779df3d2ae484a7652b19c2fbc1eb3420639e",
+      "gitBlobSha": "44ffaba3a36ce811e28046ea8f9df3b5b1756a7b"
+    },
+    "src/editor/lib/github/runtime.ts": {
+      "sha256": "c1ed3b8b33992c75485efcd9660b35cc920523cf90bc7862d9f134ba79c612e1",
+      "gitBlobSha": "b5921ee513ce43e7959e288a67a8de32829d3a3a"
+    },
+    "src/editor/lib/github/session.ts": {
+      "sha256": "04001416e3c1bb202888acaf3b64514c3dd57d298804c527670002bcafe006f0",
+      "gitBlobSha": "8fbb37f068660cfebb59a7a6ed8cc61b4c342330"
+    },
+    "src/editor/lib/github/store.ts": {
+      "sha256": "a8a88fb796a62638e8ece8de44812e0eddfcf25d9a8ac47a92ea52ec79069eff",
+      "gitBlobSha": "e81ac1867d938cb2e22e4c3f3bc61765ddf882fc"
+    },
+    "src/editor/lib/github/subdomain.ts": {
+      "sha256": "affdcd043e0f7395cb6effb685166ae41e4dee7700054fb8ca6c8af90003938c",
+      "gitBlobSha": "fc4dc1c3b0cb36106b01629ab433752287a2c7e9"
+    },
+    "src/editor/lib/github/target.ts": {
+      "sha256": "262f818d478d6a7e673f4afb89511063ee56d2b22e9d9b7fbfe8ac3afaae77e7",
+      "gitBlobSha": "1d427c4dc75a9006188cb6342dae9950f81f5af1"
+    },
+    "src/editor/lib/license/client.ts": {
+      "sha256": "80af48cdc3490d66d063c44a69c58c9a663843bbd765cfa577844547e0d6bbdf",
+      "gitBlobSha": "90b3009dc4eccb087918afc8ef4ea3921e54dd47"
+    },
+    "src/editor/lib/license/config.ts": {
+      "sha256": "db3d42b6f8bcf709115ddef65b56cdd8ed62c0a62c531a2b7f58bffc84ac5dd0",
+      "gitBlobSha": "32502b3fed26c1b09954a0f886252299fea07b28"
+    },
+    "src/editor/lib/license/flow.ts": {
+      "sha256": "f11a5daa304af45292896683e88a1f4e625b9fa0dd2efd647826973a8a554136",
+      "gitBlobSha": "3e242b29660d1e0e0dab4c08f0401cc8140cbb08"
+    },
+    "src/editor/lib/license/session.ts": {
+      "sha256": "2d6c1ceff1f5b0c8394274aedeb76643dd37f1a3fd062ef1a8c8f117d45f2de8",
+      "gitBlobSha": "5077a2a830c62a000577fbe42a42cda86fd04824"
+    },
+    "src/editor/lib/oauth/config.ts": {
+      "sha256": "863affb235f152fe1d68a67a6352da359de5174980dde55bde6f91430836a3ab",
+      "gitBlobSha": "a8ab91144c2df0f7e05d96aeac72bb23b1df6cca"
+    },
+    "src/editor/lib/oauth/flow.ts": {
+      "sha256": "e9ab1e866e1aa77f56047d92430d1a7379f1a94327aacd5309a9524e27bed7d9",
+      "gitBlobSha": "a419885af4a8f09cc14c907445c91f3e9a2b148c"
+    },
+    "src/editor/lib/persistence.ts": {
+      "sha256": "b983019a0368b6f2cb0e875b7ca9d3ebd41e289d4242c126afca7528fc49d627",
+      "gitBlobSha": "54d033e0b1be7ab227ff930c4e2b5415c0f94cdf"
+    },
+    "src/editor/lib/storage.ts": {
+      "sha256": "596220b1e5042379ba3a0b2ad1a3ab1433153f49ecd578b3df4ac0f21c6b436b",
+      "gitBlobSha": "cfec29e4e6a9802a7423540478dd04dedda89368"
+    },
+    "src/editor/lib/templates.ts": {
+      "sha256": "46b38cefc4cc0642c1a14084da8c7e89727c26bd9ff1e8776fd16ddcecffa9fc",
+      "gitBlobSha": "9d567ffa9e0a9ba0972cc7da29512a315e3c41b8"
+    },
+    "src/editor/lib/types.ts": {
+      "sha256": "13a82262890df742e8d6fcfa2e7815a562a9a4ec20ad6875edb74f75f7598765",
+      "gitBlobSha": "9429c62f55abb522ea9c1e9a3046894b0c583a50"
+    },
+    "src/editor/lib/validation.ts": {
+      "sha256": "3349a6a2376cf140bd1f90301940e3ace393e735e07d52a61405f4d514c43df4",
+      "gitBlobSha": "0b3f87630c38a125fece82a7ab0b93e0d5f8dfc7"
+    },
+    "src/editor/store.tsx": {
+      "sha256": "17ca207aa2926dae3dfdb6592bfcb8abdac83adf19138bf6392ca7ebd037abaf",
+      "gitBlobSha": "7e2ce80e878a4fd31e4a4dda6eef1e6a29a0dd97"
+    },
+    "src/layouts/Layout.astro": {
+      "sha256": "3531a4b2c6d659be9057b963dc07563807c4dbca5277a70a67f42d1a1ea0aae2",
+      "gitBlobSha": "7b0fc291de01533416cfa1877f00a98feadc3cdc"
+    },
+    "src/lib/content-schema.ts": {
+      "sha256": "1067d6177521e6b43eed6ee3cdb3f2008240762bcd3c9b567fc4623a4f270a05",
+      "gitBlobSha": "a962df31d388bb946dc8bbbc1bac7b0167578660"
+    },
+    "src/lib/content.ts": {
+      "sha256": "56d40ac8ef0d8c26cc394c24e78ff875168f94645ea520e40f3e520f6cd96a36",
+      "gitBlobSha": "2d12dde5fddae26d10f2ebb52304d30b9fca2da9"
+    },
+    "src/lib/galleries.ts": {
+      "sha256": "eda2873c8de5ffb80debd1c14d7b66b264dbdfaff482d3c15179fe00967fbca0",
+      "gitBlobSha": "0b9667a98d7f583a0659dc259a264c1b9ab46b04"
+    },
+    "src/lib/pricing.ts": {
+      "sha256": "ffa1349e9b80bf154938165c12239cc840a876fabd93fdb6772be794ab67227c",
+      "gitBlobSha": "cdd72f83408b9e9da8bf51b3b4470c8f9b59a33a"
+    },
+    "src/lib/productSite.ts": {
+      "sha256": "f6262f266b155a5ab1602f46daa5774bae19850d4cae80763f1a4fd01f6672e5",
+      "gitBlobSha": "86ee1e2692eee60391d0bf55a74d22e8cd4c0abc"
+    },
+    "src/lib/resolveImages.ts": {
+      "sha256": "a287a98788d3f71e664cc0bc13096a16a945c8479cedf4550178dc51171e983f",
+      "gitBlobSha": "4c2d4e7dbb95eed017ef045e2d7c9d718a48aa5e"
+    },
+    "src/lib/seoArticles.ts": {
+      "sha256": "235ec008f117fceb228f6d7f5977f5d9acbae68efe128cf3b526b7da36a9a47b",
+      "gitBlobSha": "3320519ef20684afb321c624bf4bfd593fb176b5"
+    },
+    "src/pages/404.astro": {
+      "sha256": "be478be3decf8f477ff70e9e06ac1f2f933a477f28a8bbda6dad05df01df812c",
+      "gitBlobSha": "0c22a73271b5409c4069fb9998cb5c3d5c605710"
+    },
+    "src/pages/[...page].astro": {
+      "sha256": "057485404f907e710d84e316a6f4f0bc4828d4c6f26fb13d77b960f492461457",
+      "gitBlobSha": "20a940bf868a5151d8b39a9235bbfd97036c6aea"
+    },
+    "src/pages/demo/[...page].astro": {
+      "sha256": "66b1a5ec12c7b75f4c1305319b4838b6f62baf5497f66fc85ef3b80b8cfa7f9b",
+      "gitBlobSha": "1fc8e28f5631b9c81f3efc77317561f93d41fc74"
+    },
+    "src/pages/editor.astro": {
+      "sha256": "5aedaa258e43279c8167d53acb5f3e30f3f28f3e5bdfc80518abbde4bf6d451a",
+      "gitBlobSha": "b6b8c26162eb181aaadbe91d9075750ed09759d0"
+    },
+    "src/pages/examples/[...path].astro": {
+      "sha256": "5ff77eaf45461ae5eb554aba5dec28de4b0b1272409862dd14d3272f8bc79433",
+      "gitBlobSha": "d827fe78637e1e45bedbfd4720f8c143d391d1a0"
+    },
+    "src/pages/faq/[...path].astro": {
+      "sha256": "bd5a1d7486ae0b31ffe9c96ed597d29be73ef6d17504187df069d3be7f73912c",
+      "gitBlobSha": "97d9e248179014bdb70e95882766009e0b7d2b8c"
+    },
+    "src/pages/guide/[...path].astro": {
+      "sha256": "2133dee61cf7bbe535bede060098f97819d90abca7f8fc937f9a2c73ade1c211",
+      "gitBlobSha": "8a03ef27b873ecf98d50f1de462bb0ea0ddc0fc5"
+    },
+    "src/pages/index.astro": {
+      "sha256": "575a66cb437486497cfe02556d060ac6755556dcd3444128ac008bc81af12fa6",
+      "gitBlobSha": "f580435fbc0fa98a25c5ec910fc0a7e91a93bd08"
+    },
+    "src/pages/learn/[slug].astro": {
+      "sha256": "81d0704bc2307c9cec1dc02e9358113e9bc8b3cf33f6d56c7274282f1faa65e5",
+      "gitBlobSha": "2167acca156dec3d151a225ce5a3ba9f7ea8af24"
+    },
+    "src/pages/robots.txt.ts": {
+      "sha256": "71dde2b4f108678143dba259c7332193e293a48570cabc6584521a63b964ccf8",
+      "gitBlobSha": "36695051d8455d68f0cf6386d8e77eceb380b0a1"
+    },
+    "src/pages/sitemap.xml.ts": {
+      "sha256": "ea939c9b04d491538bdfdbb22fa09caf35a14cbdf3f956fc37be2dbe88082f62",
+      "gitBlobSha": "a6269c833eb70d0ec2781f9f8de9b77c590ea2ac"
+    },
+    "src/portfolio/About.css": {
+      "sha256": "47e1f050a8adf185e4ff61111a3e0c26ba3a560a24cf27311f7babba71200547",
+      "gitBlobSha": "d484fb28995595d9613e77de6bdd79c595b88143"
+    },
+    "src/portfolio/About.tsx": {
+      "sha256": "9552d4fcef6d4126e77b48825e6e9ecd13e5e40b9cd75df663dce8be0bf4fc9c",
+      "gitBlobSha": "526de6999e49124f37be75f7fa439983b15cb8ce"
+    },
+    "src/portfolio/CanvasGallery.tsx": {
+      "sha256": "6f5d7f28292bb685b8b840796db73a9efb015dee08190dcd714accfb8a9173fe",
+      "gitBlobSha": "cec7db03ed90956d7dc0537522ae31d28d4a8ff8"
+    },
+    "src/portfolio/ChildPages.css": {
+      "sha256": "7c0327413b19894725027d395a23c57bc787c20e3eeeb7f70c8fb169d9336895",
+      "gitBlobSha": "387b177f01a7f9efff3fcd402f3739bc6aa7aa1d"
+    },
+    "src/portfolio/ChildPages.tsx": {
+      "sha256": "94860e6aeb969bc08ba24cb2d3f677abb39f144c6ae77778e2321950a35fbfbe",
+      "gitBlobSha": "6ad9ac80cfae0d1ad6f993bb34c2a8c8776ca796"
+    },
+    "src/portfolio/ContactForm.css": {
+      "sha256": "33e817847ef054aa9bc9212be336839819cc235d45cf02b91f5a7edd1e53c0af",
+      "gitBlobSha": "dee0b32a0a48e620fba863400671cb7cb73f8990"
+    },
+    "src/portfolio/ContactForm.tsx": {
+      "sha256": "b23f8e92024d05f2a1d14174ddfda5efa11a4b46ebc9f8bee888de0149575ef5",
+      "gitBlobSha": "732636a209aed1998d9d46dadc984aa0cb78ddb6"
+    },
+    "src/portfolio/CreativeEffects.css": {
+      "sha256": "966e01657b245115c7305981ee6f5bdbde587c481f193bc41ac039f73ae7717e",
+      "gitBlobSha": "1389b0f4312c977e180c696e2332de3d2e917f8c"
+    },
+    "src/portfolio/CreativeEffects.tsx": {
+      "sha256": "3ebd4e6252a30de4d3300e9c26b118abb7c0d5ac58d7def88cf15c5e001f8d91",
+      "gitBlobSha": "8baebc9467311c7910c2cea467fd28fefb595a9a"
+    },
+    "src/portfolio/Embed.css": {
+      "sha256": "874c252877cc8e56dd029d01ef41f10f752b722b8d76d71bc62eece83e71f78b",
+      "gitBlobSha": "82de064259825482c6911578efdbc1b5611cdba6"
+    },
+    "src/portfolio/Embed.tsx": {
+      "sha256": "5b9e387a933f9aff1652ad6f2b26e213e13f0c5974dd97b50b5f4597b8805bd9",
+      "gitBlobSha": "57416999eaf4f9278f10acec457efd86ec83a3f6"
+    },
+    "src/portfolio/Footer.css": {
+      "sha256": "98201063a9988ffb31e28a5761979f7d54abcf6876d231f3372070beeea4c33c",
+      "gitBlobSha": "4d615259336ced117fd8591abf077ff79911fec8"
+    },
+    "src/portfolio/Footer.tsx": {
+      "sha256": "9c16866690e5e229d06995d8c96e162c3b7bcd7f5426275f79760ea495c15329",
+      "gitBlobSha": "3d0fe177c83819601e25495a743900e503939750"
+    },
+    "src/portfolio/Gallery.css": {
+      "sha256": "082427db3f1394b144462c3613383a276ba5045d1fe9d1d8bfec07d8db28df54",
+      "gitBlobSha": "00b03da38749ef810d0c8162abe9e36947b6f2ba"
+    },
+    "src/portfolio/Gallery.tsx": {
+      "sha256": "10c3525fb902f7e34a3503f86b3d7137b456de7459e247459c81a8ea13304e20",
+      "gitBlobSha": "128b24be3f87d9d62197dc796854c01f54074d71"
+    },
+    "src/portfolio/Hero.css": {
+      "sha256": "5915925995028938a92eb1aa77e69bbd5c94f599e817fb043bea346278601d28",
+      "gitBlobSha": "b0d0e5229371aa027f257112d44f3519c4f788ef"
+    },
+    "src/portfolio/Hero.tsx": {
+      "sha256": "a386aafe93feec2652c95c2c7be3c713db2044c8838022d3f6069cf10ebc79c6",
+      "gitBlobSha": "337e482ef5b10308718578fea6f2f413f8221f54"
+    },
+    "src/portfolio/Logo.css": {
+      "sha256": "8fa64fa1df83ef11b96ab1a39051cded97232075d00b1a118e016ffa2e9641cd",
+      "gitBlobSha": "743d3c6665e2c1408c329bfe953d02276b50a66f"
+    },
+    "src/portfolio/Logo.tsx": {
+      "sha256": "f7424a71cead4c7e759c7b255970d15889ac657e206aaf710bfa62eaa1ec6159",
+      "gitBlobSha": "62ca5623888a3e778dd0d9bba55543a477f670a3"
+    },
+    "src/portfolio/Nav.css": {
+      "sha256": "234769fe612af3d1f9cd221e335c9970c32a5f80cfaefc6033e89c77c716f433",
+      "gitBlobSha": "032abdc0c37b77bdf8100e88740c328e7b7f764e"
+    },
+    "src/portfolio/Nav.tsx": {
+      "sha256": "819b66b3376168c3db66f8aa636904b4f4dc16466fb05519cd0022b2e07668f2",
+      "gitBlobSha": "ad7aeae2d92efacda234d48c6ea70cc1a8c50d51"
+    },
+    "src/portfolio/PageBlocks.css": {
+      "sha256": "3b8e3959b2e4b2e30852f51b972a99dd4af7b7ed7b0791094014a310c77d5ac6",
+      "gitBlobSha": "dd970a76dbd066d6c1ac52da2df18feb9493e472"
+    },
+    "src/portfolio/PageBlocks.tsx": {
+      "sha256": "19511f15b93aca033c9927e5b6dc95f804a75009808e3d1d549643ad6a25780f",
+      "gitBlobSha": "02991887aab8d8b97a120ad59bd0b996e432c7dd"
+    },
+    "src/portfolio/Portfolio.tsx": {
+      "sha256": "ccfd66ebf9d5b3f0c150cfbe7fe350d04b5001b48819b395203c3b038e708460",
+      "gitBlobSha": "626c3b054fc35600d1fa7beb0519470dd9a4d6f8"
+    },
+    "src/portfolio/PortfolioFrame.tsx": {
+      "sha256": "dee14f3a78928774e30b325ea6ff410460ec2f9f85d0034c9aebdb044c9dc018",
+      "gitBlobSha": "9359e4c31a69c8d4b9af78b3eeda2ebb46ebfcd8"
+    },
+    "src/portfolio/PortfolioPage.tsx": {
+      "sha256": "fe244a8587bef29a2903ff6fc26271c1bd7f9c7414e0b099c82dfa68318a9fb5",
+      "gitBlobSha": "614e5140d98128d4e494aaffdd368af10951ba94"
+    },
+    "src/portfolio/Signature.css": {
+      "sha256": "ebe1f3e2ed8968907ddf1381076b6e5da0e1f198c5924d9356a743f3ed1179d0",
+      "gitBlobSha": "7dc4816c52e50bcb2202c53967f55fea1d90269a"
+    },
+    "src/portfolio/Signature.tsx": {
+      "sha256": "eb33952887dacea52852fee2ecefce2d1f52a551949bd72e4b8529703825fbfe",
+      "gitBlobSha": "9a094bd85c8c16464cdb01be958f72dc9e32902a"
+    },
+    "src/portfolio/SocialLinks.css": {
+      "sha256": "22d88b6c2c5fabe369f6ab4851eabb325d0957d2f5e2f4ad31d5649fbaef25ac",
+      "gitBlobSha": "129079eef3e6c848dd9d38e90ff1e18bdb38b8e2"
+    },
+    "src/portfolio/SocialLinks.tsx": {
+      "sha256": "de2db2a42c95aec99ea6c77dd695a1c8c5e8cdd022f6049efa376fc18f9b1bc1",
+      "gitBlobSha": "0fca1a1e9e0382d45929b3f2651883d1fff9b034"
+    },
+    "src/portfolio/TextBlock.css": {
+      "sha256": "991ce509385009b98efbcce54cff70742649d6c422ffee803fda5bb9bf1c4568",
+      "gitBlobSha": "b2ee39d0f6fbfb4a7de248221022bd55c7ad73fa"
+    },
+    "src/portfolio/TextBlock.tsx": {
+      "sha256": "527a4a1286b0b4d6b4c0f9186f068a657be383c69f8d1af9ef8bc3f38c34217e",
+      "gitBlobSha": "a1e8abba5c79171e3d3dd62fe630e749e5c52571"
+    },
+    "src/portfolio/canvasLayout.ts": {
+      "sha256": "6ba0c290f22eaed8568c29a03be585eb3d92cffa8bb3148fdb9980fc9f3d0850",
+      "gitBlobSha": "46ceda7eb6e72ae277b29db76d0d6ac0960929dd"
+    },
+    "src/portfolio/frame.css": {
+      "sha256": "2ff453ca32327950c1e15bec1d0cbaeb32d772f31ee11a2f97d8880bd1d06acb",
+      "gitBlobSha": "4894dd971e29e05ce9496d85054fe6f8c483197b"
+    },
+    "src/portfolio/gridPrefs.ts": {
+      "sha256": "a5552caa990c83c1f89736cd5c8ac1d5049d10712b7e1e24e326adbade132c3f",
+      "gitBlobSha": "cbf622ff8bc98557f58267b5b5203665d3d3f86e"
+    },
+    "src/portfolio/mobileOrder.ts": {
+      "sha256": "d9ebfade5ecec91b9b5a4811a8ef041cbd07df9dac7368d1c8d2aff8b4d0905d",
+      "gitBlobSha": "d161bebfc9317b478cf26d57a2c4a36b23d899b9"
+    },
+    "src/portfolio/preview.css": {
+      "sha256": "2ba324c78c6fa0144d2d08dafa604557ddbf96de56e7c39def25dac96bc2629c",
+      "gitBlobSha": "189fd426c59ba2094f52eb34ab8123c3e748ad57"
+    },
+    "src/portfolio/safeHref.ts": {
+      "sha256": "1979542a4c619a4c52bda8aa3efe64575d073eeac42965c5a2bfe0b6bf818b7f",
+      "gitBlobSha": "bafa00523303b38d6b92e2b68d4645d46c819726"
+    },
+    "src/portfolio/theme.ts": {
+      "sha256": "707468afb7802bd12fd4b656a91269ed303054d1e4b4b4a432058246e207b893",
+      "gitBlobSha": "60f72d9343ccab57c2ff7a238be21e7d71b47339"
+    },
+    "src/portfolio/types.ts": {
+      "sha256": "9edf66ac4a7116abbf28da0c970ec769c66b447f92ff7f19b0ba0b093a2cf69b",
+      "gitBlobSha": "e9a9529d497a173ec7f9211c24cc3bf83bb2197a"
+    },
+    "src/portfolio/videoEmbed.ts": {
+      "sha256": "04ac45f410fd4363f7a6a862991fec2407093c7bebabcbe63f7e777add0c82d3",
+      "gitBlobSha": "985fb691993d2b139f5a3dd62d6b412b1f9b2130"
+    },
+    "tsconfig.json": {
+      "sha256": "ecb41637e6e4e79bb5bd2c58becc22bb82ad3bc4cb1a51f02dc3d1fa2e219a93",
+      "gitBlobSha": "69c16003b9f5148c9d049eddf3d5431a2d763fd9"
+    },
+    ".hangwork/runtime-release.json": {
+      "sha256": "33b0397bc1c04344c3ff3a1c3890f0baf1d5b9a53bccf6c1f874d31374d35891",
+      "gitBlobSha": "5a777f9895fe9138116e89a32616294184803347"
+    }
+  }
+}

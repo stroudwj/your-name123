@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 2,
+  "site": {
+    "name": "Your Name",
+    "description": "Portfolio",
+    "favicon": "favicon.svg",
+    "footer": "Made with hangwork.art"
+  },
+  "theme": {
+    "backgroundColor": "#fafafa",
+    "textColor": "#111111",
+    "mutedTextColor": "#666666",
+    "accentColor": "#000000",
+    "fontFamily": "\"Helvetica Neue\", Helvetica, Arial, sans-serif"
+  },
+  "nav": [
+    { "path": "", "label": "Home" },
+    { "path": "art", "label": "Art" },
+    { "path": "photography", "label": "Photography" },
+    { "path": "bio", "label": "About" }
+  ],
+  "profile": {
+    "image": "placeholder.png",
+    "bio": "Born in Somewhere.\nLives and works in Your City.\n\nArtist. Designer. Photographer."
+  },
+  "contact": {
+    "email": "you@example.com"
+  },
+  "social": [
+    { "label": "Instagram", "url": "https://instagram.com" },
+    { "label": "LinkedIn", "url": "https://linkedin.com" }
+  ],
+  "resume": {
+    "label": "Résumé",
+    "url": ""
+  },
+  "pages": {
+    "home": {
+      "title": "{name} — Selected Works",
+      "heading": "Selected Works",
+      "gallery": { "folder": "selected-works", "alt": "Selected work", "order": "desc" },
+      "blocks": [{ "id": "gallery", "type": "gallery" }]
+    },
+    "art": {
+      "title": "Art — {name}",
+      "gallery": { "folder": "art", "alt": "Art piece", "order": "asc" },
+      "blocks": [{ "id": "gallery", "type": "gallery" }]
+    },
+    "photography": {
+      "title": "Photography — {name}",
+      "gallery": { "folder": "photography", "alt": "Photograph", "order": "desc" },
+      "blocks": [{ "id": "gallery", "type": "gallery" }]
+    },
+    "bio": {
+      "title": "About — {name}",
+      "blocks": [{ "id": "about", "type": "about" }]
+    }
+  },
+  "galleries": {
+    "selected-works": {
+      "items": {
+        "placeholder.png": {
+          "id": "image-selected-works-placeholder-png-1",
+          "title": "Sample piece",
+          "alt": "Sample portfolio artwork",
+          "description": "Replace this sample with your own work.",
+          "link": ""
+        }
+      }
+    },
+    "art": {
+      "items": {
+        "placeholder.png": {
+          "id": "image-art-placeholder-png-1",
+          "title": "Sample piece",
+          "alt": "Sample portfolio artwork",
+          "description": "Replace this sample with your own work.",
+          "link": ""
+        }
+      }
+    },
+    "photography": {
+      "items": {
+        "placeholder.png": {
+          "id": "image-photography-placeholder-png-1",
+          "title": "Sample piece",
+          "alt": "Sample portfolio artwork",
+          "description": "Optional caption shown in the lightbox.",
+          "link": ""
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+name = "portfolio-oauth-proxy"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+# Public, non-secret values. Fill these in for your deploy:
+[vars]
+# The OAuth App client id (public). Same value the editor uses to start the flow.
+GITHUB_CLIENT_ID = "Ov23liWlyP2MLmoVBnKF"
+# CORS + caller lock. The origin(s) the hosted editor is served from (no trailing slash).
+# Comma-separated list: the canonical custom domain first, then the pages.dev fallback so
+# both keep working. Keep the first entry in sync with `site` in astro.config.product.mjs.
+ALLOWED_ORIGIN = "https://hangwork.art,https://portfolio-template-9p2.pages.dev"
+
+# The domain new sites get their default address under ([name].hangwork.art), and the
+# Cloudflare zone id for it (Cloudflare dashboard → hangwork.art → Overview → Zone ID).
+SITES_ROOT_DOMAIN = "hangwork.art"
+CF_ZONE_ID = "45dd2f188d13d5dace6eeeb7d74282e0"
+
+# SECRETS — do NOT put them here. Set them with:
+#   wrangler secret put GITHUB_CLIENT_SECRET
+#   wrangler secret put CF_DNS_TOKEN        (Cloudflare API token, DNS:Edit on the hangwork.art zone)
